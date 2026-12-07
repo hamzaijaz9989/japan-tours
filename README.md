@@ -1,24 +1,9 @@
-# Hira — Japan Tour Experiences
+# Hira Japan Experiences
 
-A responsive editorial-style website concept for a Japan-focused personal tour guide brand.
+Multi-page responsive Japan travel website, built with plain HTML, CSS and JavaScript.
 
-## Preview locally
+Pages: Home, Experiences, Destinations (Kyoto, Tokyo, Osaka, Nara, Mount Fuji/Hakone, Hiroshima/Miyajima), Meet Hira, Contact.
 
-Open `index.html` in a browser. The site is built with plain HTML, CSS and JavaScript; no build step is required.
+GitHub Pages: use branch main and folder /(root) in Settings → Pages. URL: https://hamzaijaz9989.github.io/japan-tours/.
 
-## Publish with GitHub Pages
-
-1. Open the repository's **Settings → Pages**.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Choose **main** and **/(root)**, then save.
-4. GitHub Pages will publish the site at `https://hamzaijaz9989.github.io/japan-tours/` once deployment completes.
-
-## Before going live
-
-- Replace the generic WhatsApp link with Hira's actual WhatsApp number in international format.
-- Add Hira's real Instagram profile URL.
-- Confirm the tour services, languages, locations, availability and any prices before publishing claims about them.
-- Replace stock photography with approved photos of Hira and her Japan experiences.
-- Confirm the final brand name and obtain permission to use Hira's images and identity.
-
-The current copy is intentionally editable concept copy. It does not claim verified tour credentials, fixed prices, availability or specific language capabilities.
+Before public launch: replace generic WhatsApp and Instagram links with Hira's real details; verify services, languages, availability and factual claims; replace stock photography with Hira-approved images and confirm permission to use her identity. Current content is inspiration and planning copy, not a guarantee of specific services or availability. Images are loaded from Unsplash and require internet access.
