@@ -1,1 +1,66 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meet Hira | Hira Japan</title><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=4"></head><body><div class="topline">Thoughtfully imagined journeys across Japan ✳ Made around you</div><header><a class="brand" href="index.html"><b>日</b><span>HIRA<small>JAPAN EXPERIENCES</small></span></a><button class="menu-toggle">☰</button><nav><a href="experiences.html">Experiences</a><a href="destinations.html">Destinations</a><a href="about.html">Meet Hira</a><a class="navbtn" href="contact.html">Plan your trip ↗</a></nav></header><main><section class="subhero about"><div class="shade"></div><div><label>THE PERSON BEHIND THE JOURNEY</label><h1>Travel is better<br><i>when it’s personal.</i></h1></div></section><section class="aboutbody"><img src="https://images.unsplash.com/photo-1493997181344-712f2f19d87a?auto=format&fit=crop&w=1200&q=88" alt="Peaceful Japanese garden"><div><label>A WARM WELCOME TO JAPAN</label><h2>Meet Hira<span>.</span></h2><h3>A personal connection can turn a good trip into a meaningful one.</h3><p>Japan has a way of surprising you — in its quiet details, thoughtful hospitality and unexpected places. This space is here to help you imagine a journey that feels considered, comfortable and true to your interests.</p><p>Whether you’re dreaming of a first visit, travelling with family or returning to discover somewhere new, start with the things you love. The route can grow from there.</p><a class="linebtn" href="contact.html">Say hello to Hira ↗</a></div></section><section class="values"><article><label>01</label><h3>Thoughtful planning</h3><p>Build a route around your interests, pace and travel style.</p></article><article><label>02</label><h3>Room to explore</h3><p>Balance famous highlights with time for spontaneous discoveries.</p></article><article><label>03</label><h3>Your kind of trip</h3><p>Keep the experience personal, flexible and meaningful.</p></article></section><section class="cta"><div><label>LET’S START WITH A HELLO</label><h2>Tell me what<br><i>you’re dreaming of.</i></h2></div><a class="lightbtn" href="contact.html">Get in touch ↗</a></section></main><footer><a class="brand" href="index.html"><b>日</b><span>HIRA<small>JAPAN EXPERIENCES</small></span></a><p>Thoughtful journeys. Meaningful memories.</p><nav><a href="experiences.html">Experiences</a><a href="destinations.html">Destinations</a><a href="contact.html">Contact</a></nav><small>© <span id="year"></span> Hira Japan Experiences</small></footer><script src="script.js?v=4"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meet Hira | Hira Japan</title><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=5"><style id="layout-guard">
+*{box-sizing:border-box}
+html,body{margin:0!important;padding:0!important;width:100%;max-width:100%;overflow-x:hidden}
+body{background:#f7f4ed;color:#252720;font-family:'DM Sans',Arial,sans-serif}
+.topline{min-height:32px;height:auto;padding:8px 12px!important;font-size:9px!important;line-height:1.5;text-align:center;white-space:normal}
+header{height:82px;min-height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;background:#f7f4ed}
+header .brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+header .menu-toggle{display:none;border:0;background:transparent;color:#252720;font-size:26px;padding:8px;cursor:pointer}
+header nav{display:flex;align-items:center;gap:28px}
+header nav a{display:inline-block;font-size:11px}
+.hero,.subhero{position:relative;min-height:600px;height:min(690px,78vh);background-position:center;background-size:cover;color:#fff;overflow:hidden}
+.heroText,.subhero>div:last-child{position:absolute;left:12%;right:12%;top:50%;transform:translateY(-45%);max-width:660px}
+.hero h1,.subhero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(52px,7vw,90px);line-height:1.04;letter-spacing:-.045em;margin:22px 0}
+.hero p,.subhero p{font-size:13px;line-height:1.9;max-width:450px}
+.intro{padding:100px 12%;display:grid;grid-template-columns:.8fr 1.1fr 1fr;gap:32px;align-items:start}
+.split,.story,.place,.aboutbody,.contactbody{min-width:0}
+.split{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.split img,.story img,.place img,.aboutbody img{display:block;width:100%;max-width:100%;object-fit:cover}
+.wide{padding:100px 12%}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.story,.place{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:8%;align-items:center;padding:55px 12%}
+.aboutbody,.contactbody{display:grid;grid-template-columns:1fr 1fr;gap:8%;padding:100px 12%}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:70px 12%}
+footer{display:grid;grid-template-columns:1fr 1fr 2fr;gap:20px;align-items:center;padding:42px 7% 24px}
+footer nav{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:16px}
+img{height:auto}
+@media(max-width:700px){
+ .topline{font-size:8px!important}
+ header{height:68px;min-height:68px;padding:0 6%}
+ header .menu-toggle{display:block!important;position:relative;z-index:102}
+ header nav{display:none!important;position:absolute;top:68px;left:0;right:0;width:100%;padding:12px 7%;background:#f7f4ed;box-shadow:0 12px 22px #0002;flex-direction:column;align-items:stretch;gap:0;z-index:101}
+ header nav.open{display:flex!important}
+ header nav a{display:block;width:100%;padding:14px 0;border-bottom:1px solid #dedbd2;font-size:13px}
+ header nav .navbtn{text-align:center;margin-top:10px;padding:14px}
+ .hero,.subhero{height:620px;min-height:560px}
+ .heroText,.subhero>div:last-child{left:7%;right:7%;max-width:none}
+ .hero h1,.subhero h1{font-size:clamp(46px,12vw,60px);line-height:1.05}
+ .hero p,.subhero p{font-size:13px}
+ .side-note{right:7%;max-width:180px;text-align:right;line-height:1.5}
+ .intro{display:block;padding:72px 8%}
+ .intro h2,.wide h2,.split h2{font-size:clamp(40px,10vw,54px)}
+ .intro p{margin-top:20px}
+ .split{display:flex;flex-direction:column}
+ .split img{height:300px;object-fit:cover}
+ .split>div{padding:58px 8%}
+ .wide{padding:72px 8%}
+ .tiles{grid-template-columns:1fr;gap:14px}
+ .tiles>a{height:310px}
+ .quote{padding:60px 8%}
+ .quote blockquote{font-size:26px}
+ .story,.place{display:flex;flex-direction:column;align-items:stretch;padding:35px 8%;gap:22px}
+ .story img,.place img{height:270px;width:100%;object-fit:cover}
+ .aboutbody,.contactbody{display:flex;flex-direction:column;padding:70px 8%;gap:30px}
+ .aboutbody img{height:340px}
+ .values{grid-template-columns:1fr;padding:48px 8%;gap:18px}
+ .contactbody aside{padding:28px 22px}
+ .gallery{padding:0 8% 65px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+ .gallery img{height:115px;object-fit:cover;width:100%}
+ .cta{display:block;padding:58px 8%}
+ .cta .lightbtn{margin-top:20px}
+ footer{display:flex;flex-direction:column;align-items:flex-start;padding:34px 7% 24px;gap:14px}
+ footer nav{justify-content:flex-start;gap:14px}
+ footer>small{width:100%;padding-top:18px;border-top:1px solid #dedbd2}
+}
+</style></head><body><div class="topline">Thoughtfully imagined journeys across Japan ✳ Made around you</div><header><a class="brand" href="index.html"><b>日</b><span>HIRA<small>JAPAN EXPERIENCES</small></span></a><button class="menu-toggle">☰</button><nav><a href="experiences.html">Experiences</a><a href="destinations.html">Destinations</a><a href="about.html">Meet Hira</a><a class="navbtn" href="contact.html">Plan your trip ↗</a></nav></header><main><section class="subhero about"><div class="shade"></div><div><label>THE PERSON BEHIND THE JOURNEY</label><h1>Travel is better<br><i>when it’s personal.</i></h1></div></section><section class="aboutbody"><img src="https://images.unsplash.com/photo-1493997181344-712f2f19d87a?auto=format&fit=crop&w=1200&q=88" alt="Peaceful Japanese garden"><div><label>A WARM WELCOME TO JAPAN</label><h2>Meet Hira<span>.</span></h2><h3>A personal connection can turn a good trip into a meaningful one.</h3><p>Japan has a way of surprising you — in its quiet details, thoughtful hospitality and unexpected places. This space is here to help you imagine a journey that feels considered, comfortable and true to your interests.</p><p>Whether you’re dreaming of a first visit, travelling with family or returning to discover somewhere new, start with the things you love. The route can grow from there.</p><a class="linebtn" href="contact.html">Say hello to Hira ↗</a></div></section><section class="values"><article><label>01</label><h3>Thoughtful planning</h3><p>Build a route around your interests, pace and travel style.</p></article><article><label>02</label><h3>Room to explore</h3><p>Balance famous highlights with time for spontaneous discoveries.</p></article><article><label>03</label><h3>Your kind of trip</h3><p>Keep the experience personal, flexible and meaningful.</p></article></section><section class="cta"><div><label>LET’S START WITH A HELLO</label><h2>Tell me what<br><i>you’re dreaming of.</i></h2></div><a class="lightbtn" href="contact.html">Get in touch ↗</a></section></main><footer><a class="brand" href="index.html"><b>日</b><span>HIRA<small>JAPAN EXPERIENCES</small></span></a><p>Thoughtful journeys. Meaningful memories.</p><nav><a href="experiences.html">Experiences</a><a href="destinations.html">Destinations</a><a href="contact.html">Contact</a></nav><small>© <span id="year"></span> Hira Japan Experiences</small></footer><script src="script.js?v=4"></script></body></html>
